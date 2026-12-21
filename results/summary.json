@@ -1,0 +1,246 @@
+{
+  "puzzles_file": "/home/z/my-project/download/elf_calculator/data/practice_puzzles.csv",
+  "n_puzzles": 200,
+  "strategies": {
+    "binary": {
+      "total": 254412,
+      "mean": 1272.1,
+      "max": 2602,
+      "seconds": 2.7,
+      "failures": 0
+    },
+    "window": {
+      "total": 61425,
+      "mean": 307.1,
+      "max": 581,
+      "seconds": 0.7,
+      "failures": 0
+    }
+  },
+  "best": {
+    "total": 61419,
+    "sum_lower_bound": 5288,
+    "total_gap": 56131,
+    "global_ratio": 11.61,
+    "mean_ratio": 10.74,
+    "worst_ratio": 18.156,
+    "solve_seconds": 3.4
+  },
+  "families": {
+    "independent": {
+      "n": 45,
+      "best_total": 20108,
+      "lower_bound_total": 1307,
+      "mean_ratio": 15.19
+    },
+    "mixed": {
+      "n": 48,
+      "best_total": 17735,
+      "lower_bound_total": 1356,
+      "mean_ratio": 12.8
+    },
+    "multiplicative": {
+      "n": 40,
+      "best_total": 8531,
+      "lower_bound_total": 1161,
+      "mean_ratio": 7.29
+    },
+    "shared": {
+      "n": 51,
+      "best_total": 14972,
+      "lower_bound_total": 1428,
+      "mean_ratio": 10.28
+    },
+    "tiny": {
+      "n": 16,
+      "best_total": 73,
+      "lower_bound_total": 36,
+      "mean_ratio": 2.1
+    }
+  },
+  "hardest_by_gap": [
+    {
+      "id": "practice_0179",
+      "family": "independent",
+      "n_targets": 32,
+      "lower_bound": 32,
+      "best": 581,
+      "gap": 549,
+      "ratio": 18.156
+    },
+    {
+      "id": "practice_0054",
+      "family": "independent",
+      "n_targets": 32,
+      "lower_bound": 32,
+      "best": 575,
+      "gap": 543,
+      "ratio": 17.969
+    },
+    {
+      "id": "practice_0018",
+      "family": "independent",
+      "n_targets": 32,
+      "lower_bound": 32,
+      "best": 574,
+      "gap": 542,
+      "ratio": 17.938
+    },
+    {
+      "id": "practice_0135",
+      "family": "independent",
+      "n_targets": 32,
+      "lower_bound": 32,
+      "best": 570,
+      "gap": 538,
+      "ratio": 17.812
+    },
+    {
+      "id": "practice_0055",
+      "family": "independent",
+      "n_targets": 32,
+      "lower_bound": 32,
+      "best": 568,
+      "gap": 536,
+      "ratio": 17.75
+    },
+    {
+      "id": "practice_0100",
+      "family": "independent",
+      "n_targets": 31,
+      "lower_bound": 31,
+      "best": 560,
+      "gap": 529,
+      "ratio": 18.065
+    },
+    {
+      "id": "practice_0076",
+      "family": "independent",
+      "n_targets": 31,
+      "lower_bound": 31,
+      "best": 558,
+      "gap": 527,
+      "ratio": 18.0
+    },
+    {
+      "id": "practice_0154",
+      "family": "independent",
+      "n_targets": 31,
+      "lower_bound": 31,
+      "best": 555,
+      "gap": 524,
+      "ratio": 17.903
+    },
+    {
+      "id": "practice_0138",
+      "family": "independent",
+      "n_targets": 32,
+      "lower_bound": 32,
+      "best": 555,
+      "gap": 523,
+      "ratio": 17.344
+    },
+    {
+      "id": "practice_0176",
+      "family": "independent",
+      "n_targets": 30,
+      "lower_bound": 30,
+      "best": 544,
+      "gap": 514,
+      "ratio": 18.133
+    }
+  ],
+  "hardest_by_ratio": [
+    {
+      "id": "practice_0179",
+      "family": "independent",
+      "n_targets": 32,
+      "lower_bound": 32,
+      "best": 581,
+      "gap": 549,
+      "ratio": 18.156
+    },
+    {
+      "id": "practice_0191",
+      "family": "independent",
+      "n_targets": 28,
+      "lower_bound": 28,
+      "best": 508,
+      "gap": 480,
+      "ratio": 18.143
+    },
+    {
+      "id": "practice_0176",
+      "family": "independent",
+      "n_targets": 30,
+      "lower_bound": 30,
+      "best": 544,
+      "gap": 514,
+      "ratio": 18.133
+    },
+    {
+      "id": "practice_0100",
+      "family": "independent",
+      "n_targets": 31,
+      "lower_bound": 31,
+      "best": 560,
+      "gap": 529,
+      "ratio": 18.065
+    },
+    {
+      "id": "practice_0076",
+      "family": "independent",
+      "n_targets": 31,
+      "lower_bound": 31,
+      "best": 558,
+      "gap": 527,
+      "ratio": 18.0
+    },
+    {
+      "id": "practice_0054",
+      "family": "independent",
+      "n_targets": 32,
+      "lower_bound": 32,
+      "best": 575,
+      "gap": 543,
+      "ratio": 17.969
+    },
+    {
+      "id": "practice_0034",
+      "family": "independent",
+      "n_targets": 29,
+      "lower_bound": 29,
+      "best": 521,
+      "gap": 492,
+      "ratio": 17.966
+    },
+    {
+      "id": "practice_0018",
+      "family": "independent",
+      "n_targets": 32,
+      "lower_bound": 32,
+      "best": 574,
+      "gap": 542,
+      "ratio": 17.938
+    },
+    {
+      "id": "practice_0113",
+      "family": "independent",
+      "n_targets": 28,
+      "lower_bound": 28,
+      "best": 502,
+      "gap": 474,
+      "ratio": 17.929
+    },
+    {
+      "id": "practice_0154",
+      "family": "independent",
+      "n_targets": 31,
+      "lower_bound": 31,
+      "best": 555,
+      "gap": 524,
+      "ratio": 17.903
+    }
+  ],
+  "failures": []
+}

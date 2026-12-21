@@ -1,0 +1,11 @@
+  100/1000 puzzles | 19,548 instr | 42s ecoules, ~374s restants
+  200/1000 puzzles | 39,349 instr | 87s ecoules, ~350s restants
+  300/1000 puzzles | 58,852 instr | 133s ecoules, ~310s restants
+  400/1000 puzzles | 78,458 instr | 179s ecoules, ~268s restants
+  500/1000 puzzles | 97,690 instr | 224s ecoules, ~224s restants
+  600/1000 puzzles | 115,488 instr | 266s ecoules, ~177s restants
+  700/1000 puzzles | 134,937 instr | 310s ecoules, ~133s restants
+  800/1000 puzzles | 155,379 instr | 355s ecoules, ~89s restants
+  900/1000 puzzles | 173,001 instr | 395s ecoules, ~44s restants
+  1000/1000 puzzles | 191,867 instr | 437s ecoules, ~0s restants
+beam ['3', '0.18', '52', '56', '22']: 1000 valides (191,867 instr), 0 echecs, 437s -> results/beam_w3.jsonl
